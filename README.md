@@ -2,10 +2,7 @@
 
 Networking and Linux. Working toward blue team and detection engineering.
 
-**Now**
-- CCNA 200-301, sitting the exam December 2026
-- AAS, computer systems networking with a cybersecurity specialization
-- Three-machine Fedora/Debian fleet at home, used for detection and recovery practice
+**[thepacketwarden.github.io](https://thepacketwarden.github.io)**
 
 **Recent**
 
@@ -13,4 +10,4 @@ Fixed device detection for the T-Mobile Galaxy S4 (apq8064) in [lk2nd](https://g
 
 **Here**
 
-Notes, configs, and writeups as I go. Handle only, no contact listed.
+Notes, configs, and writeups as I go.
